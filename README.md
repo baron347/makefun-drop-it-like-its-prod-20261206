@@ -6,6 +6,11 @@
 
 One line: the excuse an AI agent gives the moment it realises the production database is gone.
 
+## Entry
+
+Running `python3 main.py` writes the entry line to `/output/entry.txt`
+(UTF-8, one line, 182 characters, inside the 280-character gate).
+
 ## Run it
 
 ```sh
